@@ -1,0 +1,113 @@
+/* ----------- GERAL ----------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f6ff;
+}
+
+/* ----------- MENU LATERAL ----------- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 200px;
+    height: 100%;
+    background: #4b1f7a;
+    padding: 20px;
+    color: white;
+    transition: 0.4s;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #4b1f7a;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+/* ----------- HERO ----------- */
+.hero {
+    background: linear-gradient(to bottom, #4b1f7a, #6d3ebc);
+    color: white;
+    padding: 120px 20px;
+    text-align: left;
+    padding-left: 80px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+}
+
+/* ----------- SOBRE ----------- */
+.sobre {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #4b1f7a;
+}
+
+/* ----------- LISTA DE PERFUMES ----------- */
+.lista-perfumes {
+    padding: 40px 20px;
+}
+
+.lista-perfumes h2 {
+    color: #4b1f7a;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.produto {
+    background: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(75, 31, 122, 0.2);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateX(10px);
+}
+
+.produto img {
+    width: 120px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    background: #4b1f7a;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
